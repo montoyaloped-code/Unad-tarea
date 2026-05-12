@@ -1,0 +1,35 @@
+Sistema de Tienda UNAD con Soporte Sincrónico y Juego de Laberinto - Tarea 5
+-----------------------------------------------------------------------------
+
+REQUISITOS
+----------
+- Python 3.8 o superior
+- Librería pygame instalada (pip install pygame)
+
+ARCHIVOS INCLUIDOS
+------------------
+- main.py
+- tienda.py
+- producto.py
+- cliente.py
+- venta.py
+- detalle_venta.py
+- servidor_chat.py
+- cliente_chat.py
+- laberinto.py
+- tienda.db
+- leame.txt
+
+COMO EJECUTAR
+-------------
+python main.py
+
+NUEVA FUNCIONALIDAD (Tarea 5)
+-----------------------------
+Opción 8 del menú principal: "Jugar Laberinto"
+- Mover con flechas o WASD
+- Cronómetro inicia al moverse
+- Detecta colisiones con paredes
+- Llega de la entrada verde a la salida roja
+
+Entregado por: [Sergio Andres Montoya Lopez]
